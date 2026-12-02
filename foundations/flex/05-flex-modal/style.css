@@ -33,6 +33,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  margin:10px;
 }
 
 .close-button {
@@ -48,6 +49,7 @@ body {
   justify-content: center;
   border: 1px solid #eee;
   padding: 0;
+  margin-right:10px;
 }
 
 button {
@@ -66,4 +68,26 @@ button.cancel {
   background: white;
   border: 1px solid #ddd;
   color: royalblue;
+}
+
+.header-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header{
+  margin-right:auto;
+  padding-left: 10px;
+  font-weight: 700;
+}
+
+.content{
+  padding-left: 50px;
+  margin-left:20px;
+  margin-bottom:20px;
+}
+
+.text{
+  margin-bottom:10px;
 }
