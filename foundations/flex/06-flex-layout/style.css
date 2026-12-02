@@ -24,3 +24,49 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+
+ul{
+  list-style: none;
+}
+
+a{
+  text-decoration:none;
+  color:black;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.header,.footer{
+  display:flex;
+  justify-content:space-between;
+}
+
+.footer{
+  background-color:lightgray;
+  margin-top:auto;
+  display:flex;
+}
+
+.left-links,.right-links{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+}
+.content{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.buttons{
+  margin-top:15px;
+  padding:10px;
+  border-radius:1px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
